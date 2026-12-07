@@ -1,0 +1,19 @@
+[general]
+name=GeoRehber Turkey Population
+qgisMinimumVersion=3.34
+qgisMaximumVersion=4.99
+description=Adds Turkish province and district population (TÜİK ADNKS) to polygon layers.
+about=Matches province and district names or codes (licence plate code, TÜİK district code) in your polygon layer with official TÜİK population figures (Address Based Population Registration System, ADNKS 2024) and writes them to a new field. Matching handles Turkish letters and spellings such as İZMİR, Izmir or IZMIR, and central districts named "Merkez". By default the result is a new layer, your source data is not changed. Unmatched features are listed and can be exported as CSV. No extra Python packages are needed. Data source: TÜİK, ADNKS.
+    Poligon katmanınızdaki il ve ilçe adlarını ya da kodlarını (plaka kodu, TÜİK ilçe kodu) TÜİK nüfus verisiyle (Adrese Dayalı Nüfus Kayıt Sistemi, ADNKS 2024) eşleştirir ve yeni bir alana yazar. Türkçe karakter ve yazım farklarını (İZMİR, Izmir, IZMIR) ve "Merkez" ilçelerini tanır. Varsayılan olarak sonuç yeni bir katmandır, kaynak verinize dokunulmaz. Eşleşmeyen objeler listelenir ve CSV olarak kaydedilebilir. Kaynak: TÜİK, ADNKS.
+version=2.0.0
+author=Mehmet Ali Yanmaz (GeoRehber)
+email=georehber01@gmail.com
+homepage=https://georehber.com/qgis-eklentileri.html
+repository=https://github.com/georehber/qgis-turkey-population
+tracker=https://github.com/georehber/qgis-turkey-population/issues
+tags=population, turkey, türkiye, tuik, census, demographics, province, district, join, attribute
+category=Vector
+icon=resources/icons/icon.svg
+experimental=False
+deprecated=False
+changelog=2.0.0 - Complete rewrite: province mode fixed (totals from districts), Turkish-aware name matching, licence plate and TÜİK district codes, "Merkez" districts, result as a new layer by default, unmatched report with CSV export, shared GeoRehber menu, QGIS 4 support.
