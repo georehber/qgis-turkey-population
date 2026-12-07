@@ -1,0 +1,20 @@
+[general]
+name=GeoRehber Turkey Population
+qgisMinimumVersion=3.34
+qgisMaximumVersion=4.99
+description=Turkish province and district population (TÜİK ADNKS, 2007-2025) with built-in boundaries: density, change between years and print-ready maps.
+about=Adds official TÜİK population figures (Address Based Population Registration System, ADNKS, 2007-2025) to Turkish provinces and districts. Boundaries of 81 provinces and 973 districts are built in and can be picked from a searchable list, or you can use your own polygon layer. Names and codes (licence plate code, TÜİK district code) are matched with Turkish letters and spellings such as İZMİR, Izmir or IZMIR in mind. By default the result is a new layer, your source data is not changed. Population density and the change between two years are calculated. Density, change and proportional circle maps are made in one step, with an editable print-ready layout. Unmatched features are listed with spelling suggestions and can be exported as CSV. The interface and maps can be in Turkish or English. No extra Python packages and no internet connection are needed. Population data: TÜİK, ADNKS. Boundaries: © OpenStreetMap contributors via geoBoundaries, simplified, ODbL 1.0.
+    TÜİK nüfus verisini (Adrese Dayalı Nüfus Kayıt Sistemi, ADNKS, 2007-2025) il ve ilçelere ekler. 81 il ve 973 ilçenin sınırı eklentiyle gelir ve listeden seçilir, isterseniz kendi poligon katmanınızı da kullanabilirsiniz. Ad ve kodları (plaka kodu, TÜİK ilçe kodu) Türkçe karakter ve yazım farklarını (İZMİR, Izmir, IZMIR) tanıyarak eşleştirir. Varsayılan olarak sonuç yeni bir katmandır, kaynak verinize dokunulmaz. Nüfus yoğunluğunu ve iki yıl arasındaki değişimi hesaplar. Yoğunluk, değişim ve orantılı daire haritalarını düzenlenebilir, baskıya hazır sayfasıyla hazırlar. Eşleşmeyen objeler yazım önerisiyle listelenir ve CSV olarak kaydedilebilir. Arayüz ve haritalar Türkçe veya İngilizce olabilir. İnternet bağlantısı gerekmez. Nüfus: TÜİK, ADNKS. Sınırlar: © OpenStreetMap katkıcıları, geoBoundaries, ODbL 1.0.
+version=2.1.0
+author=Mehmet Ali Yanmaz (GeoRehber)
+email=georehber01@gmail.com
+homepage=https://georehber.com/qgis-eklentileri.html
+repository=https://github.com/georehber/qgis-turkey-population
+tracker=https://github.com/georehber/qgis-turkey-population/issues
+tags=population, density, thematic map, choropleth, turkey, türkiye, tuik, census, demographics, province, district, join, attribute
+category=Vector
+icon=resources/icons/icon.svg
+experimental=False
+deprecated=False
+changelog=2.1.0 - Built-in boundaries of 81 provinces and 973 districts with a selection list, population for every year from 2007 to 2025, change between two years and change map. Population density and area, density map with classes, proportional circle map, print-ready A4/A3 layout, spelling suggestions for unmatched names, matched TÜİK name column, English interface and maps.
+    2.0.0 - Complete rewrite: province mode fixed (totals from districts), Turkish-aware name matching, licence plate and TÜİK district codes, "Merkez" districts, result as a new layer by default, unmatched report with CSV export, shared GeoRehber menu, QGIS 4 support.
